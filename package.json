@@ -29,10 +29,15 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "esbuild": "0.28.2",
-    "eslint": "^10.9.1",
+    "eslint": "^10.11.0",
     "serve": "^14.2.4"
   },
   "dependencies": {
-    "three": "0.185.1"
+    "three": "0.186.1"
+  },
+  "overrides": {
+    "serve": {
+      "compression": "1.8.2"
+    }
   }
 }
